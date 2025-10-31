@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi chiquita preciosa NIni ❤️ - Nuestro Tesoro Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="musicaFondo" loop>
+        <source src="audio/musica.mp3" type="audio/mp3">
+    </audio>
+
+    <header>
+        <h1>Cápsula del tiempo 🤍J&R🤍</h1>
+        <p>Una cápsula del tiempo creada para ti. Desbloquea la carta secreta para continuar.</p>
+        <button id="toggleMusica">Tocar Música</button> 
+    </header>
+
+    <section id="galeria-fotos">
+        <h2>✨ Tarjetitas de recuerditos ✨</h2>
+        
+        <div id="contenedor-fotos">
+            </div>
+        
+    </section>
+
+    <section id="seccion-secreta">
+        <h2> 🗝️ Desbloquear Carta Secreta 🗝️ </h2>
+        <div id="desbloqueo">
+            <p>¿Cuál es la parte de tu cuerpo que me vuelve loco? **(La respuesta es simple y corta, dos palabras en primera persona con un espacio)**</p>
+            <input type="text" id="contrasena" placeholder="Escribe tu respuesta aquí...">
+            <button onclick="intentarDesbloquear()">Desbloquear</button>
+            <p id="mensaje-error" class="error-text"></p>
+        </div>
+
+        <div id="carta-contenido" class="oculto">
+            <h3>❤️ Mi carta de amor para el amor de mi vida ❤️</h3>
+            <p>Mi amor...</p>
+            <p>Jamás te sientas solita mi niña, que tú tienes a tu novio que te ama con todo su corazoncito. Sí, mami, aunque eres una mujer complicada y enojoncita, un poquito explosiva y a veces sin motivos, jeje. Una mujer preciosa que parece una niñita haciendo berrinchitos, que está enojada o sonriendo de repente y que se siente por todo o por nada. ¡De esa mujer preciosa me enamoré! Y a esa mujer hermosa siempre cuidaré. La amo y la amaré por el resto de mi vida. Me importas mucho para perderte, mi amor, sé que no soy perfecto, pero realmente me estoy esforzando para ser esa persona que te mereces. ¡Y es que quiero que seas tú y solamente tú! 💕 La verdad es que **tus ojos me vuelven loco**.</p>
+            <p>❤️ Gracias por cada risa, cada abrazo y cada momento hermoso. Eres eso que cuando nací no necesitaba, pero ahora no puedo seguir viviendo sin ti. ❤️</p>
+            <p>Con todo mi amor 💕💕💕</p>
+            <p>Jorge Raúl (tu príncipe 🤴🏻🤍)</p>
+            </div>
+    </section>
+
+    <footer>
+        <p>Hecho con código y con mucho amor por tu Inge Jorge 💻❤️</p>
+        <p>Actualizaciones cada 30 días, solo que esta me agarró en curva, jeje. ¡TE AMO! ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
